@@ -1,0 +1,3 @@
+This combined storyboard works because all team members’ user stories describe the same core need: they are busy and cannot constantly check stock prices, so they want the system to monitor stocks for them and notify them only when something important happens. The main difference is the type of user: some are beginners, some are students, some are working professionals, and one is a more active trader. But the overall flow is still the same, which makes it appropriate to combine them into one storyboard for Deliverable 3
+
+[revisedDia.pdf](https://github.com/user-attachments/files/26605682/revisedDia.pdf)
